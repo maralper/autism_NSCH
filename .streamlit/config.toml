@@ -1,0 +1,12 @@
+[theme]
+base = "light"
+primaryColor = "#0a8f88"
+textColor = "#2f3640"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f4f1"
+borderColor = "#e4e0da"
+blueColor = "#0a8f88"
+blueBackgroundColor = "#e9f4f3"
+blueTextColor = "#0d4a46"
+yellowColor = "#d9a21b"
+orangeColor = "#c4552f"
